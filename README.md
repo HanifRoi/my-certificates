@@ -9,6 +9,11 @@ Selamat datang di repositori dokumentasi pencapaian saya. Repositori ini berisi 
 - Menyelesaikan kursus intensif berdurasi 36.5 jam mengenai Framework Laravel.
 - 📄 [Lihat Sertifikat](./sertifikat/Sertifikat-Udemy-Laravel.pdf)
 
+**Programmer Zaman Now (PZN) - React.js: Pemula sampai Mahir** _(November 2026)_
+
+- Menyelesaikan kursus berdurasi 10.5 jam mengenai dasar-dasar pengembangan antarmuka web dengan React.js.
+- 📄 [Lihat Sertifikat](./sertifikat/Sertifikat-Udemy-ReactJs.pdf)
+
 **Aksademy - Python Fundamentals: Your First Step Into Machine Learning** _(November 2026)_
 
 - Menyelesaikan program bootcamp yang diselenggarakan oleh Aksademy (Aksara Teknologi Mandiri).
