@@ -4,6 +4,11 @@ Selamat datang di repositori dokumentasi pencapaian saya. Repositori ini berisi 
 
 ## Sertifikasi Profesional & Kursus
 
+**Special Skill Indonesia - Free Class Website Development with AI** _(Desember 2026)_
+
+- Menyelesaikan kelas pengembangan website dengan memanfaatkan AI.
+- 📄 [Lihat Sertifikat](./sertifikat/Sertifikat-Website%20Development%20with%20AI%20-%20Hanif%20Roihan.png)
+
 **Programmer Zaman Now (PZN) - Laravel: Pemula sampai Mahir** _(November 2026)_
 
 - Menyelesaikan kursus intensif berdurasi 36.5 jam mengenai Framework Laravel.
