@@ -4,6 +4,12 @@ Selamat datang di repositori dokumentasi pencapaian saya. Repositori ini berisi 
 
 ## Sertifikasi Profesional & Kursus
 
+**Ngulik Data - SQL 101: Belajar SQL dari Nol** _(Desember 2026)_
+
+- Menyelesaikan kursus dasar SQL dari nol.
+- 📄 [Lihat Sertifikat](./sertifikat/sql-101-certificate_Hanif_Roihan.png)
+- 🔗 [Verifikasi Sertifikat](https://ngulikdata.com/certificates/5VhGeNJQOcho)
+
 **Special Skill Indonesia - Free Class Website Development with AI** _(Desember 2026)_
 
 - Menyelesaikan kelas pengembangan website dengan memanfaatkan AI.
