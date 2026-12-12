@@ -15,6 +15,11 @@ Selamat datang di repositori dokumentasi pencapaian saya. Repositori ini berisi 
 - Menyelesaikan kelas pengembangan website dengan memanfaatkan AI.
 - 📄 [Lihat Sertifikat](./sertifikat/Sertifikat-Website%20Development%20with%20AI%20-%20Hanif%20Roihan.png)
 
+**RevoU - Coding Camp Software Engineering** _(Desember 2026)_
+
+- Menyelesaikan kursus online bersertifikat selama 1 minggu yang diselenggarakan oleh RevoU.
+- 📄 [Lihat Sertifikat](./sertifikat/CCSE_roi.hanifroihan@gmail.com_CCSE-301126-01-1-00033.pdf)
+
 **Programmer Zaman Now (PZN) - Laravel: Pemula sampai Mahir** _(November 2026)_
 
 - Menyelesaikan kursus intensif berdurasi 36.5 jam mengenai Framework Laravel.
